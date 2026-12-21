@@ -10,7 +10,7 @@ backglassNotes: "Backglass bundled in main download"
 fps: 60
 postInstallRename:
   - source: "pinmame/altsound/romFile"
-    destination: "music/Thriller"
+    destination: "music"
 romBundled: true
 romChecksum: "0453CB461B426BFC53E70863B3CC5A60"
 romNotes: "Extract 'Rock.zip' from 'Rom.zip' in main download."
