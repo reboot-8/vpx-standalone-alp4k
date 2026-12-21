@@ -1,13 +1,16 @@
 ---
 altSoundArchiveFormat: "zip"
-altSoundArchiveRoot: "pack michael/music"
+altSoundArchiveRoot: "pack michael/music/Thriller"
 altSoundBundled: true
 altSoundChecksum: "B0B12BFF07602A46BC97D3BFF4A22E1A"
-altSoundNotes: "Music is in the bundled .zip"
+altSoundNotes: "Music is bunded in the download"
 backglassBundled: true
 backglassChecksum: "1D4CDD920453F2AFDE6CF6FB074364D8"
 backglassNotes: "Backglass bundled in main download"
 fps: 60
+postInstallRename:
+  - source: "pack michael/music/Thriller"
+    destination: "music/Thriller"
 romBundled: true
 romChecksum: "0453CB461B426BFC53E70863B3CC5A60"
 romNotes: "Extract 'Rock.zip' from 'Rom.zip' in main download."
