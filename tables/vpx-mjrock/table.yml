@@ -1,9 +1,9 @@
 ---
 altSoundArchiveFormat: "zip"
-altSoundArchiveRoot: "pack michael/music/Thriller"
+altSoundArchiveRoot: "pack michael/music"
 altSoundBundled: true
 altSoundChecksum: "B0B12BFF07602A46BC97D3BFF4A22E1A"
-altSoundNotes: "Music is bunded in the download"
+altSoundNotes: "Music included in main download"
 backglassBundled: true
 backglassChecksum: "1D4CDD920453F2AFDE6CF6FB074364D8"
 backglassNotes: "Backglass bundled in main download"
