@@ -18,7 +18,6 @@ romVersionOverride: "rock"
 tableVPSId: "QfnpHsJR"
 tagline: "Hee Hee!"
 testers:
-  - "Reboot"
-  - "The Wizard Team"
+  - "reboot"
 vpxChecksum: "DDFC7647823207634EADDE1765E337FF"
 vpxVPSId: "0WTIv8I3"
