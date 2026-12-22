@@ -13,7 +13,7 @@ postInstallRename:
     destination: "music"
 romChecksum: "0B00F373C02B15CDB0369E29BF2E5B82"
 romNotes: "Download 'rock' rom"
-romUrlOverride: "-l0A_meZEd"
+romUrlOverride: "https://pinballnirvana.com/forums/resources/rock.2246/"
 romVersionOverride: "rock"
 tableVPSId: "QfnpHsJR"
 tagline: "Hee Hee!"
