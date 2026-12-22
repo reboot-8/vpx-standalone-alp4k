@@ -3,19 +3,18 @@ altSoundArchiveFormat: "zip"
 altSoundArchiveRoot: "pack michael/music"
 altSoundBundled: true
 altSoundChecksum: "B0B12BFF07602A46BC97D3BFF4A22E1A"
-altSoundNotes: "Music included in main download"
+altSoundNotes: "Included in the VPX download. Use the main VPX download zip."
 backglassBundled: true
 backglassChecksum: "1D4CDD920453F2AFDE6CF6FB074364D8"
-backglassNotes: "Backglass bundled in main download"
+backglassNotes: "Included in the VPX download"
 fps: 60
 postInstallRename:
-  - source: "pinmame/altsound/romFile"
+  - source: "pinmame/altsound/rock"
     destination: "music"
-  - source: "pinmame/roms/romFile.zip"
-    destination: "pinmame/roms/rock.zip"
-romBundled: true
-romChecksum: "0453CB461B426BFC53E70863B3CC5A60"
-romNotes: "Extract 'Rock.zip' from 'Rom.zip' in main download."
+romChecksum: "0B00F373C02B15CDB0369E29BF2E5B82"
+romNotes: "Download 'rock' rom"
+romUrlOverride: "https://pinballnirvana.com/forums/resources/rock.2246/"
+romVersionOverride: "rock"
 tableVPSId: "QfnpHsJR"
 tagline: "Hee Hee!"
 testers:
